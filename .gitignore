@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Project management files (local only)
+PROJECT_MANAGEMENT.md
+CLEANUP_SUMMARY.md
+install.py
+*.prompt
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.tox/
+tox.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files and media (keep demo files)
+yolo*.pt
+*.npy
+parking.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
