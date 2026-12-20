@@ -3,14 +3,6 @@
 An AI-powered parking-space monitoring project built with **Python, YOLO11 Segmentation, PyTorch, and OpenCV**. The system detects vehicles in a video stream and combines the vehicle masks with a parking-lot probability map and predefined regions to estimate and display available parking spaces.
 
 <p align="center">
-  <img src="Demo/probability_map.png" alt="Parking-lot probability map used by the detection pipeline" width="850" />
-</p>
-
-<p align="center">
-  <em>Parking-lot probability map used by the image-processing pipeline.</em>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white" alt="Python 3.8 or newer" />
   <img src="https://img.shields.io/badge/YOLO11-Segmentation-purple" alt="YOLO11 segmentation" />
   <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white" alt="OpenCV" />
