@@ -306,7 +306,7 @@ The tests cover utility functions, region-file loading and saving, frame process
 
 ## License and Attribution
 
-This repository includes an `Apache-2.0` license. Review the `LICENSE` file before modifying or redistributing the project. The current `pyproject.toml` package metadata identifies **Daniel Bobritski** as the package author; preserve applicable upstream attribution and license notices when publishing a fork or modified version.
+This repository includes an `Apache-2.0` license. Review the `LICENSE` file before modifying or redistributing the project. The current `pyproject.toml` package metadata preserve applicable upstream attribution and license notices when publishing a fork or modified version.
 
 ---
 
