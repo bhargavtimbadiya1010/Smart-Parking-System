@@ -6,7 +6,6 @@ An AI-powered parking-space monitoring project built with **Python, YOLO11 Segme
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white" alt="Python 3.8 or newer" />
   <img src="https://img.shields.io/badge/YOLO11-Segmentation-purple" alt="YOLO11 segmentation" />
   <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg" alt="Apache 2.0 license" />
 </p>
 
 ## Table of Contents
@@ -136,7 +135,6 @@ AI-Based-Smart-Parking-Space-Detection/
 ├── pyproject.toml
 ├── run_optimized.py
 ├── .gitignore
-└── LICENSE
 ```
 
 > **Model weights:** The `.gitignore` file excludes `yolo*.pt` model files. The application is configured to use `yolo11n-seg.pt` and Ultralytics can download that checkpoint automatically on the first run if it is not present locally.
@@ -302,11 +300,7 @@ Install the dependencies, activate the virtual environment, and run:
 pytest
 ```
 
-The tests cover utility functions, region-file loading and saving, frame processing, path resolution, and video playback behavior.
-
-## License and Attribution
-
-This repository includes an `Apache-2.0` license. Review the `LICENSE` file before modifying or redistributing the project. The current `pyproject.toml` package metadata preserve applicable upstream attribution and license notices when publishing a fork or modified version.
+The tests cover utility functions, region-file loading and saving, frame processing, path resolution, and video playback behavior. 
 
 ---
 
